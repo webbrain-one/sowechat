@@ -1,3 +1,5 @@
+
+
 # Wechat(WeiXin) Web Api Based On Laravel PHP Framework
  
 [中文文档：基于Laravel PHP框架的微信网页版Api](https://github.com/mistcheng/sowechat/blob/master/readme_zh.md)
@@ -129,7 +131,7 @@ php artisan wechat:send
 
 ##### 2.3.6 Sending wechat message (Web Api)
 ```bash
-php artisan wechat:serve --port=your_port
+php artisan serve --port=your_port
 ```
 >When you call the api, you must start the web server.
 >The easiest way is start a mini server with the command above.
